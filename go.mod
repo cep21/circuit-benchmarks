@@ -1,11 +1,11 @@
 module github.com/cep21/circuit-benchmarks
 
-go 1.21.6
+go 1.26.2
 
 require (
 	github.com/afex/hystrix-go v0.0.0-20180502004556-fa1af6a1f4f5
 	github.com/cep21/circuit/v4 v4.1.0
-	github.com/iand/circuit v0.0.9
+	github.com/iand/circuit v0.1.0
 	github.com/rubyist/circuitbreaker v2.2.1+incompatible
 	github.com/sony/gobreaker v1.0.0
 	github.com/streadway/handy v0.0.0-20200128134331-0f66f006fb2e
